@@ -1,0 +1,83 @@
+
+
+body {
+  background-color: lightblue;
+  text-align:center;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+div {
+  max-width: 500px;
+  margin: auto;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+input[type="text"] {
+  padding: 8px;
+  width: 65%;
+  border: 1px solid #ccc;
+  border-radius: 40px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:nth-child(2) {
+  background-color: red;
+  color: white;
+}
+
+div > button {
+  margin: 10px 5px;
+  background-color: #4caf50;
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+li span {
+  flex: 1;
+}
+
+li span.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+input[type="checkbox"] {
+  cursor: pointer;
+}
+
+li input[type="text"] {
+  width: 60%;
+}
+
+li button:last-child {
+  background-color: #e53935;
+  color: white;
+}
+
+
